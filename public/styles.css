@@ -56,14 +56,14 @@ a { color: inherit; }
 
 .rings { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(1.5rem, 4vw, 3rem); }
 .ring { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: clamp(2rem, 4vw, 3.2rem) 1.5rem; border: 12px solid var(--c); color: #fff; text-decoration: none; transition: transform .2s ease; min-height: 340px; }
-.ring--red { --c: var(--red); border-radius: 56% 44% 52% 48% / 48% 56% 44% 52%; transform: rotate(-2deg); }
-.ring--blue { --c: var(--blue); border-radius: 46% 54% 49% 51% / 55% 45% 55% 45%; transform: rotate(2deg); }
-.ring--red { background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url(/assets/hero/wallpaper-ai.webp) center / cover; }
-.ring--blue { background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url(/assets/hero/wallpaper-tr.webp) center / cover; }
-.ring:hover { transform: rotate(0) scale(1.02); }
+.ring--red { --c: #a8302f; border-radius: 50%; }
+.ring--blue { --c: #3b4fd8; border-radius: 50%; }
+.ring--red { background: url(/assets/hero/wallpaper-ai.webp) center / 260% auto; }
+.ring--blue { background: url(/assets/hero/wallpaper-tr.webp) center / 260% auto; }
+.ring:hover { transform: scale(1.02); }
 .ring .pill { display: block; width: min(100%, 430px); height: auto; margin: 0 auto; transform: rotate(-3deg); filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
 .ring--blue .pill { transform: rotate(-2deg); }
-.ring .sub { margin: 1rem 0 0; color: #fff; background: #000; padding: .7rem 1.4rem; border-radius: 999px; font-weight: 600; max-width: 28ch; }
+.ring .sub { margin: 1rem 0 0; color: #fff; background: #000; padding: .55rem 1.1rem; border-radius: 999px; font-weight: 800; font-size: .72rem; text-transform: uppercase; line-height: 1.25; max-width: 40ch; text-wrap: balance; }
 .ring--blue .sub { background: var(--yellow); color: #000; }
 
 /* Sections */
@@ -146,6 +146,8 @@ a { color: inherit; }
 
 /* AI Cards Against Humanity */
 .section--red { background: var(--red); color: #fff; }
+.section--red { padding: clamp(1.5rem, 3vw, 2.5rem) 0; }
+.section--red .section-head { margin-bottom: 1rem; }
 .section--red .section-head { align-items: flex-end; }
 .section-sub { margin: .4rem 0 0; font-size: clamp(1rem, 2vw, 1.25rem); font-weight: 600; opacity: .95; }
 .cards-slider { list-style: none; margin: 0; padding: 0 0 .2rem; display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -203,6 +205,7 @@ a { color: inherit; }
 .join .join-extra { display: block; margin-top: 2.5rem; }
 .card--join { max-width: none; width: 100%; flex-direction: row; align-items: center; color: var(--ink); }
 .card--join .cover { flex: 0 0 38%; aspect-ratio: auto; min-height: 190px; }
+.card--join + .card--join { margin-top: 1.4rem; }
 .card--join .body { justify-content: center; }
 
 /* Article pages */
@@ -255,6 +258,7 @@ a { color: inherit; }
   .vplayer { max-width: 400px; margin-inline: auto; width: 100%; }
 }
 @media (max-width: 600px) {
+  .ring .sub { font-size: .62rem; padding: .45rem .9rem; max-width: 34ch; }
   .card--no-mobile { display: none; }
   .badge, .reels--slider .badge { top: .5rem; left: .5rem; font-size: .5rem; padding: .2rem .45rem; letter-spacing: .03em; max-width: calc(100% - 1rem); }
   .play { left: .6rem; bottom: .6rem; width: 36px; height: 36px; }
