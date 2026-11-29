@@ -18,8 +18,8 @@ const HEADER = `  <header class="site-header">
 const FOOTER = `  <footer class="site-footer">
     <div class="wrap">
       <img src="/assets/logo.jpg" alt="Human Therapist" width="144" height="40">
-      <p>Human-Therapist.org holds an idea therapists have never had to articulate before: Therapy is the Therapeutic Relationship between two human people.</p>
-      <p>© 2026 Human-Therapist.org</p>
+      <p>Human-Therapist.org Therapy is The Therapeutic Relationship with a Human-Therapist.  Keep Therapy Human.</p>
+      <p>2026 Human-Therapist.org</p>
     </div>
   </footer>`;
 
@@ -122,7 +122,7 @@ ${FOOTER}
 }
 
 export function renderSitemap(videos) {
-  const urls = ["/", "/therapeutic-relationship/", "/ai-harms/", "/for-human-therapists/", ...videos.map((v) => v.url)];
+  const urls = ["/", "/therapeutic-relationship/", "/ai-harms/", "/for-human-therapists/", "/human-therapists-struggling/", ...videos.map((v) => v.url)];
   const body = urls.map((u) => `  <url><loc>${esc(SITE + u)}</loc></url>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
