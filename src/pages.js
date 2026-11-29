@@ -18,7 +18,7 @@ const HEADER = `  <header class="site-header">
 const FOOTER = `  <footer class="site-footer">
     <div class="wrap">
       <img src="/assets/logo.jpg" alt="Human Therapist" width="144" height="40">
-      <p>Human-Therapist.org Therapy is The Therapeutic Relationship with a Human-Therapist.  Keep Therapy Human.</p>
+      <p>Therapy is The Therapeutic Relationship with a Human-Therapist.<br>Keep Therapy Human.</p>
       <p>2026 Human-Therapist.org</p>
     </div>
   </footer>`;
