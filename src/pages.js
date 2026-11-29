@@ -65,7 +65,10 @@ export function renderVideoPage(v, related, igUrl = `https://www.instagram.com/$
   <title>${esc(v.title)} | Human-Therapist.org</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(pageUrl)}">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/favicon-512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <meta property="og:type" content="video.other">
   <meta property="og:title" content="${esc(v.title)}">
   <meta property="og:description" content="${esc(description)}">
