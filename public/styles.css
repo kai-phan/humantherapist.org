@@ -263,7 +263,7 @@ a { color: inherit; }
   .vplayer { max-width: 400px; margin-inline: auto; width: 100%; }
 }
 @media (max-width: 600px) {
-  .ring .sub { font-size: .5rem; padding: .35rem .75rem; max-width: 34ch; }
+  .ring .sub { font-size: .5rem; padding: .35rem .75rem; max-width: 100%; }
   .card--no-mobile { display: none; }
   .badge, .reels--slider .badge { top: .5rem; left: .5rem; font-size: .5rem; padding: .2rem .45rem; letter-spacing: .03em; max-width: calc(100% - 1rem); }
   .play { left: .6rem; bottom: .6rem; width: 36px; height: 36px; }
