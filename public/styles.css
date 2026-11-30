@@ -63,7 +63,7 @@ a { color: inherit; }
 .ring:hover { transform: scale(1.02); }
 .ring .pill { display: block; width: min(100%, 430px); height: auto; margin: 0 auto; transform: rotate(-3deg); filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
 .ring--blue .pill { transform: rotate(-2deg); }
-.ring .sub { margin: 1rem 0 0; color: #fff; background: #000; padding: .4rem .9rem; border-radius: 999px; font-weight: 800; font-size: .6rem; text-transform: uppercase; line-height: 1.25; max-width: 40ch; text-wrap: balance; }
+.ring .sub { margin: 1rem 0 0; color: #fff; background: #000; padding: .4rem .9rem; border-radius: 999px; font-weight: 800; font-size: .6rem; text-transform: uppercase; line-height: 1.25; max-width: 29em; text-wrap: balance; }
 .ring--blue .sub { background: var(--yellow); color: #000; }
 
 /* Sections */
@@ -263,7 +263,7 @@ a { color: inherit; }
   .vplayer { max-width: 400px; margin-inline: auto; width: 100%; }
 }
 @media (max-width: 600px) {
-  .ring .sub { font-size: .5rem; padding: .35rem .75rem; max-width: 100%; }
+  .ring .sub { font-size: 1.65vw; padding: .35rem .6rem; max-width: none; white-space: nowrap; margin-inline: -1.2rem; }
   .card--no-mobile { display: none; }
   .badge, .reels--slider .badge { top: .5rem; left: .5rem; font-size: .5rem; padding: .2rem .45rem; letter-spacing: .03em; max-width: calc(100% - 1rem); }
   .play { left: .6rem; bottom: .6rem; width: 36px; height: 36px; }
