@@ -26,7 +26,7 @@ export const REDACT = ["Alejandro Daniel Pina, LMFT", "Alejandro Daniel Pina", "
 
 // Sync limits (the cron job copies new videos from Instagram into R2).
 export const TAG_CHECKS_PER_RUN = 20; // Instagram tag lookups per run, oldest check first
-export const TAG_RECHECK_MS = 6 * 60 * 60 * 1000; // how often each video's tags are read again
+export const TAG_RECHECK_MS = 60 * 60 * 1000; // how often each video's tags are read again
 export const MAX_NEW_PER_RUN = 8; // keeps a run well inside Workers subrequest limits
 export const MAX_VIDEO_BYTES = 150 * 1024 * 1024;
 export const MAX_ZERNIO_PAGES = 3; // 500 posts per page; Zernio keeps about 12 months
